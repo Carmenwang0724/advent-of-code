@@ -1,0 +1,5 @@
+# Puzzle inputs stay local: the Advent of Code FAQ asks people not to share them
+inputs/
+
+.DS_Store
+__pycache__/
